@@ -78,5 +78,5 @@ The report uses the CY24SU10 base theme. The title colour is navy `#12239E`. Six
 Export the page from Power BI (**File → Export → PNG**), save it as `screenshots/dashboard.png`, and add it here:
 
 ```markdown
-![Dashboard](screenshots/dashboard.png)
+Images/HR dahboard.jpeg
 ```
